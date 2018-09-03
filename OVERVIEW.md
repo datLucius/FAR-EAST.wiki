@@ -4,4 +4,8 @@ Planning a trip - especially an extended trip - can be an incredibly daunting ta
 
 # GLOSSARY
 
-[Where-Should-I-Go](Where Should I Go)
+BEFORE YOU START
+WHERE SHOULD I GO
+HOW TO LEARN ABOUT THE LOCATION
+
+
